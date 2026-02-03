@@ -1,6 +1,7 @@
-{
-  "name": "packege",
-  "private": true,
+{ 
+  "name": "TaskLogin",
+  "home":"https://github.com/sanjoymahat/TaskLogin.github.ion.git",
+    "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
